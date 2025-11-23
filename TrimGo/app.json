@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "scheme": "acme",
+    "plugins": [
+      "expo-router"
+    ],
+    "name": "TrimGo",
+    "slug": "TrimGo",
+    "extra": {
+      "eas": {
+        "projectId": ""
+      }
+    }
+  }
+}
